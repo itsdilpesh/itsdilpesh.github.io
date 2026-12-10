@@ -8,7 +8,7 @@
   <!-- Primary SEO -->
   <title>Logix: Keka Time Tracker &amp; Work Hours Calculator</title>
   <meta name="description" content="Free Chrome extension that calculates your Keka work hours in one click. See total hours, a live counter and the exact time your full or half day ends.">
-  <meta name="keywords" content="Keka time tracker, Keka hours calculator, Keka attendance calculator, Keka work hours, Keka effective hours, Keka logout time calculator, Keka chrome extension, Keka gross hours, Keka remote clock-in, attendance hours calculator">
+  <meta name="keywords" content="Keka time tracker, Keka hours calculator, Keka logout time calculator, Keka effective hours, Keka gross hours vs effective hours, Keka attendance calculator, Keka work hours, Keka HRMS, Keka chrome extension, Keka remote clock-in, Keka break time, office hours calculator">
   <meta name="author" content="Dilpesh Badarshahi">
   <meta name="creator" content="Dilpesh Badarshahi">
   <meta name="publisher" content="Dilpesh Badarshahi">
@@ -46,6 +46,8 @@
   <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Slack, Discord) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="en_IN">
+  <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:site_name" content="Logix by Dilpesh Badarshahi">
   <meta property="og:title" content="Logix: Keka Time Tracker &amp; Work Hours Calculator">
   <meta property="og:description" content="Open your Keka attendance page, click Logix, and see total hours, a live counter and the exact time your day wraps up. Free Chrome extension.">
@@ -70,129 +72,276 @@
   <meta name="twitter:data2" content="5.0 / 5 (18 ratings)">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://itsdilpesh.github.io/#website",
-        "url": "https://itsdilpesh.github.io/",
-        "name": "Dilpesh Badarshahi",
-        "inLanguage": "en",
-        "publisher": { "@id": "https://itsdilpesh.github.io/#person" }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://itsdilpesh.github.io/logix/#webpage",
-        "url": "https://itsdilpesh.github.io/logix/",
-        "name": "Logix: Keka Time Tracker & Work Hours Calculator",
-        "description": "Free Chrome extension that calculates your Keka work hours in one click. See total hours, a live counter and the exact time your full or half day ends.",
-        "inLanguage": "en",
-        "isPartOf": { "@id": "https://itsdilpesh.github.io/#website" },
-        "about": { "@id": "https://itsdilpesh.github.io/logix/#app" },
-        "mainEntity": { "@id": "https://itsdilpesh.github.io/logix/#app" },
-        "primaryImageOfPage": { "@id": "https://itsdilpesh.github.io/logix/#ogimage" },
-        "breadcrumb": { "@id": "https://itsdilpesh.github.io/logix/#breadcrumb" },
-        "datePublished": "2026-12-10",
-        "dateModified": "2026-12-10",
-        "author": { "@id": "https://itsdilpesh.github.io/#person" }
-      },
-      {
-        "@type": "ImageObject",
-        "@id": "https://itsdilpesh.github.io/logix/#ogimage",
-        "url": "https://itsdilpesh.github.io/logix/og-image.png",
-        "contentUrl": "https://itsdilpesh.github.io/logix/og-image.png",
-        "width": 1200,
-        "height": 630,
-        "caption": "Logix: Keka Time Tracker"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://itsdilpesh.github.io/logix/#app",
-        "name": "Logix: Keka Time Tracker",
-        "alternateName": ["Logix", "Logix Keka Time Tracker", "Keka hours calculator"],
-        "description": "Logix is a work hours calculator for Keka HR. Open your Keka attendance page, click Logix, and see your total hours and the exact time your day wraps up.",
-        "applicationCategory": "BrowserApplication",
-        "applicationSubCategory": "Productivity",
-        "operatingSystem": "Chrome, Microsoft Edge, Brave (Chromium browsers)",
-        "browserRequirements": "Requires a Chromium-based browser",
-        "permissions": "activeTab, storage",
-        "softwareVersion": "1.3.2",
-        "releaseNotes": "Pending remote clock-ins can count toward total hours and wrap-up time. Automatic Keka theme and dark mode matching.",
-        "dateModified": "2026-12-10",
-        "fileSize": "150KiB",
-        "inLanguage": "en",
-        "isAccessibleForFree": true,
-        "url": "https://itsdilpesh.github.io/logix/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm",
-        "installUrl": "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm",
-        "sameAs": ["https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm"],
-        "image": ["https://itsdilpesh.github.io/logix/og-image.png", "https://itsdilpesh.github.io/logix/icons/icon512.png"],
-        "thumbnailUrl": "https://itsdilpesh.github.io/logix/icons/icon512.png",
-        "screenshot": { "@id": "https://itsdilpesh.github.io/logix/#ogimage" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "18", "bestRating": "5", "worstRating": "1" },
-        "featureList": [
-          "One-click Keka work hours calculation",
-          "Live hours, minutes and seconds counter",
-          "Exact full-day and half-day end time",
-          "Remote clock-in support including pending approvals",
-          "Multi-location biometric punch merging",
-          "Automatic lunch break deduction",
-          "Full, half and partial day targets",
-          "Automatic Keka theme and dark mode matching"
-        ],
-        "keywords": "Keka time tracker, Keka hours calculator, Keka attendance, work hours calculator",
-        "author": { "@id": "https://itsdilpesh.github.io/#person" },
-        "publisher": { "@id": "https://itsdilpesh.github.io/#person" },
-        "contributor": [
-          { "@type": "Person", "name": "Piyush Patel", "url": "https://www.linkedin.com/in/piyush-patel-268967166/" },
-          { "@type": "Person", "name": "Pratik Soni", "url": "https://www.linkedin.com/in/pratiksonidesign/" }
-        ]
-      },
-      {
-        "@type": "Person",
-        "@id": "https://itsdilpesh.github.io/#person",
-        "name": "Dilpesh Badarshahi",
-        "url": "https://itsdilpesh.github.io/",
-        "jobTitle": "Tech Lead",
-        "sameAs": ["https://www.linkedin.com/in/dilpesh-badarshahi/", "https://github.com/itsdilpesh"]
-      },
-      {
-        "@type": "HowTo",
-        "@id": "https://itsdilpesh.github.io/logix/#howto",
-        "name": "How to calculate your Keka work hours",
-        "description": "Calculate your Keka work hours and exact log-off time in three steps with the free Logix Chrome extension.",
-        "totalTime": "PT1M",
-        "estimatedCost": { "@type": "MonetaryAmount", "currency": "USD", "value": "0" },
-        "tool": { "@type": "HowToTool", "name": "Logix Chrome extension" },
-        "step": [
-          { "@type": "HowToStep", "position": 1, "name": "Install Logix", "text": "Add the free Logix extension from the Chrome Web Store. It also works in Edge, Brave and other Chromium browsers.", "url": "https://itsdilpesh.github.io/logix/#how" },
-          { "@type": "HowToStep", "position": 2, "name": "Open Keka attendance", "text": "Go to your attendance log in the Keka portal.", "url": "https://itsdilpesh.github.io/logix/#how" },
-          { "@type": "HowToStep", "position": 3, "name": "Click the Logix icon", "text": "See total hours, a live counter and the exact time your day wraps up.", "url": "https://itsdilpesh.github.io/logix/#how" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://itsdilpesh.github.io/logix/#faq",
-        "mainEntity": [
-          { "@type": "Question", "name": "How do I calculate my work hours in Keka?", "acceptedAnswer": { "@type": "Answer", "text": "Install Logix from the Chrome Web Store, open your Keka attendance page and click the Logix icon. It reads your punches and shows total hours worked and the time your day ends, with no manual addition." } },
-          { "@type": "Question", "name": "Does Logix handle multiple office locations and biometric machines?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Logix combines punches from several Keka biometric machines into one total without counting duplicates." } },
-          { "@type": "Question", "name": "Does Logix count remote clock-ins that are pending approval?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, optionally. You can choose in Settings whether pending remote clock-ins count toward your total hours and wrap-up time. Logix also shows how much time is pending and who needs to approve it." } },
-          { "@type": "Question", "name": "Is Logix free and is my data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Logix is free. It reads attendance data only from your own Keka page inside your browser, stores settings locally, and does not collect or send your data anywhere." } },
-          { "@type": "Question", "name": "Is Logix an official Keka product?", "acceptedAnswer": { "@type": "Answer", "text": "No. Logix is an independent tool and is not affiliated with or endorsed by Keka Technologies." } }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://itsdilpesh.github.io/logix/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://itsdilpesh.github.io/" },
-          { "@type": "ListItem", "position": 2, "name": "Logix: Keka Time Tracker", "item": "https://itsdilpesh.github.io/logix/" }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://itsdilpesh.github.io/#website",
+      "url": "https://itsdilpesh.github.io/",
+      "name": "Dilpesh Badarshahi",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://itsdilpesh.github.io/#person"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://itsdilpesh.github.io/logix/#webpage",
+      "url": "https://itsdilpesh.github.io/logix/",
+      "name": "Logix: Keka Time Tracker & Work Hours Calculator",
+      "description": "Free Chrome extension that calculates your Keka work hours in one click. See total hours, a live counter and the exact time your full or half day ends.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://itsdilpesh.github.io/#website"
+      },
+      "about": {
+        "@id": "https://itsdilpesh.github.io/logix/#app"
+      },
+      "mainEntity": {
+        "@id": "https://itsdilpesh.github.io/logix/#app"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://itsdilpesh.github.io/logix/#ogimage"
+      },
+      "breadcrumb": {
+        "@id": "https://itsdilpesh.github.io/logix/#breadcrumb"
+      },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "author": {
+        "@id": "https://itsdilpesh.github.io/#person"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://itsdilpesh.github.io/logix/#ogimage",
+      "url": "https://itsdilpesh.github.io/logix/og-image.png",
+      "contentUrl": "https://itsdilpesh.github.io/logix/og-image.png",
+      "width": 1200,
+      "height": 630,
+      "caption": "Logix: Keka Time Tracker"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://itsdilpesh.github.io/logix/#app",
+      "name": "Logix: Keka Time Tracker",
+      "alternateName": [
+        "Logix",
+        "Logix Keka Time Tracker",
+        "Keka hours calculator",
+        "Keka logout time calculator",
+        "Keka effective hours calculator"
+      ],
+      "description": "Logix is a work hours calculator for Keka HR. Open your Keka attendance page, click Logix, and see your total hours and the exact time your day wraps up.",
+      "applicationCategory": "BrowserApplication",
+      "applicationSubCategory": "Productivity",
+      "operatingSystem": "Chrome, Microsoft Edge, Brave (Chromium browsers)",
+      "browserRequirements": "Requires a Chromium-based browser",
+      "permissions": "activeTab, storage",
+      "softwareVersion": "1.3.2",
+      "releaseNotes": "Pending remote clock-ins can count toward total hours and wrap-up time. Automatic Keka theme and dark mode matching.",
+      "dateModified": "2026-12-10",
+      "fileSize": "150KiB",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "url": "https://itsdilpesh.github.io/logix/",
+      "downloadUrl": "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm",
+      "installUrl": "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm",
+      "sameAs": [
+        "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm"
+      ],
+      "image": [
+        "https://itsdilpesh.github.io/logix/og-image.png",
+        "https://itsdilpesh.github.io/logix/icons/icon512.png"
+      ],
+      "thumbnailUrl": "https://itsdilpesh.github.io/logix/icons/icon512.png",
+      "screenshot": {
+        "@id": "https://itsdilpesh.github.io/logix/#ogimage"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "ratingCount": "18",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "featureList": [
+        "One-click Keka work hours calculation",
+        "Live hours, minutes and seconds counter",
+        "Exact full-day and half-day end time",
+        "Remote clock-in support including pending approvals",
+        "Multi-location biometric punch merging",
+        "Automatic lunch break deduction",
+        "Full, half and partial day targets",
+        "Automatic Keka theme and dark mode matching"
+      ],
+      "keywords": "Keka time tracker, Keka hours calculator, Keka attendance, work hours calculator",
+      "author": {
+        "@id": "https://itsdilpesh.github.io/#person"
+      },
+      "publisher": {
+        "@id": "https://itsdilpesh.github.io/#person"
+      },
+      "contributor": [
+        {
+          "@type": "Person",
+          "name": "Piyush Patel",
+          "url": "https://www.linkedin.com/in/piyush-patel-268967166/"
+        },
+        {
+          "@type": "Person",
+          "name": "Pratik Soni",
+          "url": "https://www.linkedin.com/in/pratiksonidesign/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://itsdilpesh.github.io/#person",
+      "name": "Dilpesh Badarshahi",
+      "url": "https://itsdilpesh.github.io/",
+      "jobTitle": "Tech Lead",
+      "sameAs": [
+        "https://www.linkedin.com/in/dilpesh-badarshahi/",
+        "https://github.com/itsdilpesh"
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://itsdilpesh.github.io/logix/#howto",
+      "name": "How to calculate your Keka work hours",
+      "description": "Calculate your Keka work hours and exact log-off time in three steps with the free Logix Chrome extension.",
+      "totalTime": "PT1M",
+      "estimatedCost": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": "0"
+      },
+      "tool": {
+        "@type": "HowToTool",
+        "name": "Logix Chrome extension"
+      },
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Install Logix",
+          "text": "Add the free Logix extension from the Chrome Web Store. It also works in Edge, Brave and other Chromium browsers.",
+          "url": "https://itsdilpesh.github.io/logix/#how"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Open Keka attendance",
+          "text": "Go to your attendance log in the Keka portal.",
+          "url": "https://itsdilpesh.github.io/logix/#how"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Click the Logix icon",
+          "text": "See total hours, a live counter and the exact time your day wraps up.",
+          "url": "https://itsdilpesh.github.io/logix/#how"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://itsdilpesh.github.io/logix/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I calculate my work hours in Keka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Install Logix from the Chrome Web Store, open your Keka attendance page and click the Logix icon. It reads your punches and shows total hours worked and the time your day ends, with no manual addition."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is effective hours in Keka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Effective hours is the time you were actually clocked in on Keka: the total of every in-to-out punch pair, with breaks left out. Logix shows it as a live counter and measures your full, half or partial day target against it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between gross hours and effective hours in Keka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gross hours runs from your first punch in to your last punch out (or to now), breaks included. Effective hours counts only the time between in and out punches. The difference is your break time. Logix shows all three: Total time (gross), Effective time and Break used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate my logout time in Keka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your logout time is your first punch in, plus your target hours (for example 8h for a full day), plus all the breaks you have taken. Logix does this automatically and shows it as, for example, “Full day wrapping up at 7:04 PM!”"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Logix handle multiple office locations and biometric machines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Logix combines punches from several Keka biometric machines into one total without counting duplicates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Logix count remote clock-ins that are pending approval?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, optionally. You can choose in Settings whether pending remote clock-ins count toward your total hours and wrap-up time. Logix also shows how much time is pending and who needs to approve it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Logix free and is my data safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Logix is free. It reads attendance data only from your own Keka page inside your browser, stores settings locally, and does not collect or send your data anywhere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Logix an official Keka product?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Logix is an independent tool and is not affiliated with or endorsed by Keka Technologies."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://itsdilpesh.github.io/logix/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://itsdilpesh.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Logix: Keka Time Tracker",
+          "item": "https://itsdilpesh.github.io/logix/"
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -453,6 +602,15 @@
     footer .disc { flex-basis: 100%; font-size: .8rem; padding-top: 20px; border-top: 1px solid var(--line); }
 
 
+    /* Keka hours explainer */
+    .explain { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .explain .tile { grid-column: auto; }
+    .explain .w-full { grid-column: 1 / -1; background: linear-gradient(160deg, #fff, var(--brand-soft)); border-color: #d9d1ff; }
+    .eq { margin-top: 16px; font-family: var(--mono); font-size: .82rem; color: var(--ink-2); background: #faf9fe; border: 1px dashed #d9d1ff; border-radius: 10px; padding: 10px 12px; }
+    .eq b { color: var(--brand-ink); }
+    .eq.big { font-size: .95rem; text-align: center; padding: 14px; background: #fff; }
+    @media (max-width: 900px) { .explain { grid-template-columns: 1fr; } }
+
     /* Buy me a tea */
     .tea { display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; padding: 40px 44px; border-radius: 28px; background: linear-gradient(135deg, #fff7ed, #fef3c7); border: 1px solid #fde3b0; position: relative; overflow: hidden; }
     .tea::after { content: ''; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(251,191,36,.25), transparent 70%); }
@@ -505,6 +663,7 @@
       <a class="brand" href="/logix/"><img src="icon.png" alt="Logix icon" width="34" height="34">Logix</a>
       <nav class="links" aria-label="Main">
         <a href="#features">Features</a>
+        <a href="#keka-hours">Keka hours</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
         <a class="btn btn-brand btn-sm" href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">Add to Chrome</a>
@@ -695,6 +854,40 @@
       </div>
     </section>
 
+    <!-- KEKA HOURS EXPLAINED -->
+    <section id="keka-hours" style="padding-top:20px">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="eyebrow">Keka hours explained</span>
+          <h2>Keka effective hours vs gross hours, and your logout time</h2>
+          <p>Keka shows punches, gross hours and effective hours, but not when you can actually log off. Here's what each number means and how Logix works out your end time.</p>
+        </div>
+        <div class="explain">
+          <article class="tile reveal">
+            <h3>Effective hours</h3>
+            <p>The time you were actually clocked in: the sum of every in-to-out punch pair. This is the big counter in Logix, and the number your day target is measured against.</p>
+            <div class="eq">10:15&rarr;13:05 + 13:54&rarr;now = <b>6h 12m</b></div>
+          </article>
+          <article class="tile reveal">
+            <h3>Gross hours (total time)</h3>
+            <p>From your first punch in to now, breaks included. Logix shows this as <em>Total time</em>, so it matches what Keka calls gross hours.</p>
+            <div class="eq">effective + breaks = <b>7h 02m</b></div>
+          </article>
+          <article class="tile reveal">
+            <h3>Break time</h3>
+            <p>The gaps between an out punch and the next in punch, such as lunch. Logix shows it as <em>Break used</em>, and you can set a default break in Settings.</p>
+            <div class="eq">13:05&rarr;13:54 = <b>49m</b></div>
+          </article>
+          <article class="tile w-full reveal">
+            <h3>How Logix calculates your Keka logout time</h3>
+            <p>Your day ends when your <strong>effective hours reach your target</strong> (by default 8h for a full day, 4h for a half day and 2h for a partial day). Every break pushes the end time later, so Logix calculates:</p>
+            <div class="eq big">logout time = first punch in + target hours + breaks taken</div>
+            <p style="margin-top:12px">Example: first punch 10:15 AM + 8h target + 49m of breaks = <strong>full day wrapping up at 7:04 PM</strong>. Pending remote clock-ins can be included or left out in Settings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- HOW -->
     <section id="how" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
       <div class="wrap">
@@ -780,6 +973,18 @@
           <details open>
             <summary>How do I calculate my work hours in Keka?</summary>
             <p>Install Logix from the Chrome Web Store, open your Keka attendance page and click the Logix icon. It reads your punches and shows total hours worked and the time your day ends, with no manual addition.</p>
+          </details>
+          <details>
+            <summary>What is effective hours in Keka?</summary>
+            <p>Effective hours is the time you were actually clocked in on Keka: the total of every in-to-out punch pair, with breaks left out. Logix shows it as a live counter and measures your full, half or partial day target against it.</p>
+          </details>
+          <details>
+            <summary>What is the difference between gross hours and effective hours in Keka?</summary>
+            <p>Gross hours runs from your first punch in to your last punch out (or to now), breaks included. Effective hours counts only the time between in and out punches. The difference is your break time. Logix shows all three: Total time (gross), Effective time and Break used.</p>
+          </details>
+          <details>
+            <summary>How do I calculate my logout time in Keka?</summary>
+            <p>Your logout time is your first punch in, plus your target hours (for example 8h for a full day), plus all the breaks you have taken. Logix does this automatically and shows it as, for example, &ldquo;Full day wrapping up at 7:04 PM!&rdquo;</p>
           </details>
           <details>
             <summary>Does Logix handle multiple office locations and biometric machines?</summary>

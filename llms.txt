@@ -5,7 +5,7 @@
 ## Pages
 
 - [Developer profile](https://itsdilpesh.github.io/): background, skills, featured work and contact
-- [Logix: Keka Time Tracker](https://itsdilpesh.github.io/logix/): free Chrome extension that calculates Keka work hours in one click, showing total hours, a live counter and the exact time the full or half day ends. Supports remote clock-ins (including pending approvals), multi-location biometric punches, lunch deduction and full/half/partial day targets. Independent tool, not affiliated with Keka Technologies.
+- [Logix: Keka Time Tracker](https://itsdilpesh.github.io/logix/): free Chrome extension that calculates Keka work hours in one click, showing total hours, a live counter and the exact time the full or half day ends. Explains Keka effective hours vs gross hours and calculates logout time as first punch in + target hours + breaks. Supports remote clock-ins (including pending approvals), multi-location biometric punches, lunch deduction and full/half/partial day targets. Independent tool, not affiliated with Keka Technologies.
 
 ## Links
 
