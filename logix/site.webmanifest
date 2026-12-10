@@ -1,0 +1,14 @@
+{
+  "name": "Logix: Keka Time Tracker",
+  "short_name": "Logix",
+  "description": "Free Chrome extension that calculates your Keka work hours in one click.",
+  "start_url": "/logix/",
+  "scope": "/logix/",
+  "display": "browser",
+  "background_color": "#fbfaff",
+  "theme_color": "#7c5cff",
+  "icons": [
+    { "src": "/logix/icons/icon192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/logix/icons/icon512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

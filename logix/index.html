@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Primary SEO -->
+  <title>Logix: Keka Time Tracker &amp; Work Hours Calculator</title>
+  <meta name="description" content="Free Chrome extension that calculates your Keka work hours in one click. See total hours, a live counter and the exact time your full or half day ends.">
+  <meta name="keywords" content="Keka time tracker, Keka hours calculator, Keka attendance calculator, Keka work hours, Keka effective hours, Keka logout time calculator, Keka chrome extension, Keka gross hours, Keka remote clock-in, attendance hours calculator">
+  <meta name="author" content="Dilpesh Badarshahi">
+  <meta name="creator" content="Dilpesh Badarshahi">
+  <meta name="publisher" content="Dilpesh Badarshahi">
+  <meta name="application-name" content="Logix">
+  <meta name="category" content="Productivity">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="bingbot" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://itsdilpesh.github.io/logix/">
+  <link rel="alternate" hreflang="en" href="https://itsdilpesh.github.io/logix/">
+  <link rel="alternate" hreflang="x-default" href="https://itsdilpesh.github.io/logix/">
+  <link rel="author" href="https://itsdilpesh.github.io/">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <!-- Search Console / Bing verification: paste your codes here, then uncomment
+  <meta name="google-site-verification" content="">
+  <meta name="msvalidate.01" content="">
+  -->
+
+  <!-- Icons, PWA & browser UI -->
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/icon16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#7c5cff">
+  <meta name="color-scheme" content="light">
+  <meta name="apple-mobile-web-app-title" content="Logix">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="msapplication-TileColor" content="#7c5cff">
+  <meta name="msapplication-TileImage" content="icons/icon192.png">
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Slack, Discord) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Logix by Dilpesh Badarshahi">
+  <meta property="og:title" content="Logix: Keka Time Tracker &amp; Work Hours Calculator">
+  <meta property="og:description" content="Open your Keka attendance page, click Logix, and see total hours, a live counter and the exact time your day wraps up. Free Chrome extension.">
+  <meta property="og:url" content="https://itsdilpesh.github.io/logix/">
+  <meta property="og:image" content="https://itsdilpesh.github.io/logix/og-image.png">
+  <meta property="og:image:secure_url" content="https://itsdilpesh.github.io/logix/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logix extension panel showing a live Keka hours counter and the time the full day wraps up">
+  <meta property="og:updated_time" content="2026-12-10T00:00:00+05:30">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Logix: Keka Time Tracker &amp; Work Hours Calculator">
+  <meta name="twitter:description" content="One-click Keka work hours calculator. Total hours, live counter and your exact log-off time. Free.">
+  <meta name="twitter:image" content="https://itsdilpesh.github.io/logix/og-image.png">
+  <meta name="twitter:image:alt" content="Logix extension panel showing a live Keka hours counter">
+  <meta name="twitter:label1" content="Price">
+  <meta name="twitter:data1" content="Free">
+  <meta name="twitter:label2" content="Rating">
+  <meta name="twitter:data2" content="5.0 / 5 (18 ratings)">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://itsdilpesh.github.io/#website",
+        "url": "https://itsdilpesh.github.io/",
+        "name": "Dilpesh Badarshahi",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://itsdilpesh.github.io/#person" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://itsdilpesh.github.io/logix/#webpage",
+        "url": "https://itsdilpesh.github.io/logix/",
+        "name": "Logix: Keka Time Tracker & Work Hours Calculator",
+        "description": "Free Chrome extension that calculates your Keka work hours in one click. See total hours, a live counter and the exact time your full or half day ends.",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://itsdilpesh.github.io/#website" },
+        "about": { "@id": "https://itsdilpesh.github.io/logix/#app" },
+        "mainEntity": { "@id": "https://itsdilpesh.github.io/logix/#app" },
+        "primaryImageOfPage": { "@id": "https://itsdilpesh.github.io/logix/#ogimage" },
+        "breadcrumb": { "@id": "https://itsdilpesh.github.io/logix/#breadcrumb" },
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "author": { "@id": "https://itsdilpesh.github.io/#person" }
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://itsdilpesh.github.io/logix/#ogimage",
+        "url": "https://itsdilpesh.github.io/logix/og-image.png",
+        "contentUrl": "https://itsdilpesh.github.io/logix/og-image.png",
+        "width": 1200,
+        "height": 630,
+        "caption": "Logix: Keka Time Tracker"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://itsdilpesh.github.io/logix/#app",
+        "name": "Logix: Keka Time Tracker",
+        "alternateName": ["Logix", "Logix Keka Time Tracker", "Keka hours calculator"],
+        "description": "Logix is a work hours calculator for Keka HR. Open your Keka attendance page, click Logix, and see your total hours and the exact time your day wraps up.",
+        "applicationCategory": "BrowserApplication",
+        "applicationSubCategory": "Productivity",
+        "operatingSystem": "Chrome, Microsoft Edge, Brave (Chromium browsers)",
+        "browserRequirements": "Requires a Chromium-based browser",
+        "permissions": "activeTab, storage",
+        "softwareVersion": "1.3.2",
+        "releaseNotes": "Pending remote clock-ins can count toward total hours and wrap-up time. Automatic Keka theme and dark mode matching.",
+        "dateModified": "2026-12-10",
+        "fileSize": "150KiB",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "url": "https://itsdilpesh.github.io/logix/",
+        "downloadUrl": "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm",
+        "installUrl": "https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm",
+        "sameAs": ["https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm"],
+        "image": ["https://itsdilpesh.github.io/logix/og-image.png", "https://itsdilpesh.github.io/logix/icons/icon512.png"],
+        "thumbnailUrl": "https://itsdilpesh.github.io/logix/icons/icon512.png",
+        "screenshot": { "@id": "https://itsdilpesh.github.io/logix/#ogimage" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "18", "bestRating": "5", "worstRating": "1" },
+        "featureList": [
+          "One-click Keka work hours calculation",
+          "Live hours, minutes and seconds counter",
+          "Exact full-day and half-day end time",
+          "Remote clock-in support including pending approvals",
+          "Multi-location biometric punch merging",
+          "Automatic lunch break deduction",
+          "Full, half and partial day targets",
+          "Automatic Keka theme and dark mode matching"
+        ],
+        "keywords": "Keka time tracker, Keka hours calculator, Keka attendance, work hours calculator",
+        "author": { "@id": "https://itsdilpesh.github.io/#person" },
+        "publisher": { "@id": "https://itsdilpesh.github.io/#person" },
+        "contributor": [
+          { "@type": "Person", "name": "Piyush Patel", "url": "https://www.linkedin.com/in/piyush-patel-268967166/" },
+          { "@type": "Person", "name": "Pratik Soni", "url": "https://www.linkedin.com/in/pratiksonidesign/" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://itsdilpesh.github.io/#person",
+        "name": "Dilpesh Badarshahi",
+        "url": "https://itsdilpesh.github.io/",
+        "jobTitle": "Tech Lead",
+        "sameAs": ["https://www.linkedin.com/in/dilpesh-badarshahi/", "https://github.com/itsdilpesh"]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://itsdilpesh.github.io/logix/#howto",
+        "name": "How to calculate your Keka work hours",
+        "description": "Calculate your Keka work hours and exact log-off time in three steps with the free Logix Chrome extension.",
+        "totalTime": "PT1M",
+        "estimatedCost": { "@type": "MonetaryAmount", "currency": "USD", "value": "0" },
+        "tool": { "@type": "HowToTool", "name": "Logix Chrome extension" },
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Install Logix", "text": "Add the free Logix extension from the Chrome Web Store. It also works in Edge, Brave and other Chromium browsers.", "url": "https://itsdilpesh.github.io/logix/#how" },
+          { "@type": "HowToStep", "position": 2, "name": "Open Keka attendance", "text": "Go to your attendance log in the Keka portal.", "url": "https://itsdilpesh.github.io/logix/#how" },
+          { "@type": "HowToStep", "position": 3, "name": "Click the Logix icon", "text": "See total hours, a live counter and the exact time your day wraps up.", "url": "https://itsdilpesh.github.io/logix/#how" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://itsdilpesh.github.io/logix/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "How do I calculate my work hours in Keka?", "acceptedAnswer": { "@type": "Answer", "text": "Install Logix from the Chrome Web Store, open your Keka attendance page and click the Logix icon. It reads your punches and shows total hours worked and the time your day ends, with no manual addition." } },
+          { "@type": "Question", "name": "Does Logix handle multiple office locations and biometric machines?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Logix combines punches from several Keka biometric machines into one total without counting duplicates." } },
+          { "@type": "Question", "name": "Does Logix count remote clock-ins that are pending approval?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, optionally. You can choose in Settings whether pending remote clock-ins count toward your total hours and wrap-up time. Logix also shows how much time is pending and who needs to approve it." } },
+          { "@type": "Question", "name": "Is Logix free and is my data safe?", "acceptedAnswer": { "@type": "Answer", "text": "Logix is free. It reads attendance data only from your own Keka page inside your browser, stores settings locally, and does not collect or send your data anywhere." } },
+          { "@type": "Question", "name": "Is Logix an official Keka product?", "acceptedAnswer": { "@type": "Answer", "text": "No. Logix is an independent tool and is not affiliated with or endorsed by Keka Technologies." } }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://itsdilpesh.github.io/logix/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://itsdilpesh.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Logix: Keka Time Tracker", "item": "https://itsdilpesh.github.io/logix/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand: #7c5cff;
+      --brand-2: #a78bfa;
+      --brand-ink: #4c2fd6;
+      --brand-soft: #f1edff;
+      --ink: #14112b;
+      --ink-2: #4a4766;
+      --muted: #7a7795;
+      --line: #e8e5f3;
+      --bg: #fbfaff;
+      --card: #ffffff;
+      --ok: #10b981;
+      --warn: #f59e0b;
+      --bad: #ef4444;
+      --radius: 22px;
+      --shadow-sm: 0 1px 2px rgba(20,17,43,.04), 0 4px 14px rgba(20,17,43,.05);
+      --shadow-lg: 0 2px 6px rgba(20,17,43,.04), 0 30px 80px rgba(76,47,214,.16);
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    a { color: var(--brand-ink); }
+    img { display: block; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header { position: sticky; top: 0; z-index: 40; background: rgba(251,250,255,.82); backdrop-filter: blur(14px); border-bottom: 1px solid transparent; transition: border-color .2s; }
+    header.scrolled { border-color: var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: -.02em; text-decoration: none; color: var(--ink); }
+    .brand img { width: 34px; height: 34px; }
+    .links { display: flex; align-items: center; gap: 30px; font-size: .94rem; font-weight: 500; }
+    .links a { color: var(--ink-2); text-decoration: none; }
+    .links a:hover { color: var(--ink); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-weight: 700; text-decoration: none; border-radius: 14px; transition: transform .18s, box-shadow .18s, background .18s; white-space: nowrap; }
+    .btn-sm { padding: 10px 18px; font-size: .9rem; }
+    .btn-lg { padding: 16px 26px; font-size: 1.02rem; }
+    .btn-brand { background: var(--brand); color: #fff; box-shadow: 0 8px 24px rgba(124,92,255,.35), inset 0 1px 0 rgba(255,255,255,.25); }
+    .btn-brand:hover { transform: translateY(-2px); background: #6d4bff; box-shadow: 0 14px 34px rgba(124,92,255,.42); }
+    .btn-line { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+    .btn-line:hover { border-color: #cfc7f5; }
+    .btn svg { width: 20px; height: 20px; }
+
+    /* Hero */
+    .hero { position: relative; padding: 72px 0 80px; text-align: center; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: -200px -10% auto; height: 720px; z-index: -1;
+      background: radial-gradient(closest-side at 30% 40%, rgba(167,139,250,.35), transparent),
+                  radial-gradient(closest-side at 72% 30%, rgba(124,92,255,.22), transparent),
+                  radial-gradient(closest-side at 50% 80%, rgba(56,189,248,.14), transparent); }
+    .hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background-image: radial-gradient(rgba(76,47,214,.12) 1px, transparent 1px); background-size: 22px 22px; mask-image: radial-gradient(ellipse 60% 50% at 50% 30%, #000, transparent); -webkit-mask-image: radial-gradient(ellipse 60% 50% at 50% 30%, #000, transparent); }
+    .badge { display: inline-flex; align-items: center; gap: 10px; padding: 6px 8px 6px 6px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm); font-size: .86rem; font-weight: 600; color: var(--ink-2); margin-bottom: 26px; text-decoration: none; }
+    .badge b { background: var(--brand-soft); color: var(--brand-ink); padding: 3px 10px; border-radius: 999px; font-size: .78rem; }
+    .stars { color: #f5b301; letter-spacing: 1px; font-family: system-ui, "Segoe UI Symbol", sans-serif; }
+    h1 { font-size: clamp(2.6rem, 6.2vw, 4.9rem); line-height: 1.02; letter-spacing: -.045em; font-weight: 800; max-width: 920px; margin: 0 auto; }
+    h1 .hl { position: relative; color: var(--brand); white-space: nowrap; }
+    h1 .hl svg { position: absolute; left: 0; bottom: -.12em; width: 100%; height: .3em; }
+    .sub { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--ink-2); max-width: 660px; margin: 24px auto 0; }
+    .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+    .trust { display: flex; gap: 22px; justify-content: center; flex-wrap: wrap; margin-top: 22px; font-size: .88rem; color: var(--muted); font-weight: 500; }
+    .trust span::before { content: '✓'; color: var(--ok); font-weight: 800; margin-right: 6px; }
+
+    /* Browser mockup */
+    .stage { position: relative; max-width: 1040px; margin: 64px auto 0; }
+    .browser { background: #fff; border-radius: 18px; border: 1px solid var(--line); box-shadow: var(--shadow-lg); overflow: hidden; text-align: left; }
+    .chrome { display: flex; align-items: center; gap: 14px; padding: 12px 16px; background: #f6f5fb; border-bottom: 1px solid var(--line); }
+    .dots { display: flex; gap: 7px; } .dots i { width: 11px; height: 11px; border-radius: 50%; background: #e2dff0; }
+    .dots i:nth-child(1) { background: #ff6159; } .dots i:nth-child(2) { background: #ffbd2e; } .dots i:nth-child(3) { background: #28c941; }
+    .url { flex: 1; max-width: 460px; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; font-size: .78rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+    .url::before { content: ''; width: 10px; height: 10px; border-radius: 3px; border: 2px solid #b9b5cf; }
+    .ext { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; background: var(--brand-soft); box-shadow: 0 0 0 2px rgba(124,92,255,.35); }
+    .ext img { width: 18px; height: 18px; }
+    .page { display: grid; grid-template-columns: 180px 1fr; min-height: 540px; }
+    .side { background: #faf9fe; border-right: 1px solid var(--line); padding: 18px 14px; display: grid; align-content: start; gap: 8px; }
+    .side i { display: block; height: 10px; border-radius: 6px; background: #ebe8f5; }
+    .side i.on { background: var(--brand-soft); height: 30px; border-radius: 9px; }
+    .side i:nth-child(odd) { width: 80%; }
+    .log { padding: 22px 26px; }
+    .log h4 { font-size: .95rem; margin-bottom: 4px; }
+    .log p { font-size: .78rem; color: var(--muted); margin-bottom: 16px; }
+    .row { display: grid; grid-template-columns: 96px 1fr 76px; align-items: center; gap: 14px; padding: 11px 0; border-top: 1px dashed var(--line); font-size: .78rem; color: var(--ink-2); }
+    .row .d { font-weight: 600; color: var(--ink); }
+    .tl { position: relative; height: 10px; border-radius: 6px; background: #f1eff8; }
+    .tl b { position: absolute; top: 0; bottom: 0; border-radius: 6px; background: #d9d3f7; }
+    .tl b.r { background: repeating-linear-gradient(45deg, #fde68a, #fde68a 4px, #fef3c7 4px, #fef3c7 8px); }
+    .row .h { text-align: right; font-family: var(--mono); color: var(--muted); }
+    .row.today .tl b:last-child { background: linear-gradient(90deg, #d9d3f7, var(--brand)); }
+
+    /* Logix popup: replica of the real extension UI (popup.html / style.css), zoomed */
+    .popup { --pc: #814bff; position: absolute; top: 34px; right: -28px; width: 252px; zoom: 1.2; background: #fff; border-radius: 14px; border: 1px solid #e6e6e6; box-shadow: 0 30px 80px rgba(20,17,43,.22), 0 0 0 6px rgba(129,75,255,.08); text-align: left; overflow: hidden; font-family: 'Inter', sans-serif; color: #0d0d0d; animation: rise .9s cubic-bezier(.2,.8,.2,1) .4s both; }
+    .popup * { font-family: 'Inter', sans-serif; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+    .lx-h { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid #e6e6e6; }
+    .lx-h b { font-size: 14px; font-weight: 700; line-height: 150%; }
+    .lx-h svg { width: 20px; height: 20px; }
+    .lx-body { padding: 16px; }
+    .lx-tabs { display: flex; gap: 4px; margin-bottom: 12px; padding: 4px; background: #f8f9fa; border-radius: 8px; }
+    .lx-tabs button { flex: 1; padding: 8px; border: 0; border-radius: 6px; font-size: 10px; font-weight: 600; background: transparent; color: #666; cursor: pointer; transition: all .2s; }
+    .lx-tabs button:hover { background: #e9ecef; color: #333; }
+    .lx-tabs button.on { background: var(--pc); color: #fff; box-shadow: 0 2px 4px rgba(129,75,255,.2); }
+    .lx-time { background: var(--pc); padding: 10px 8px; display: flex; border-radius: 12px; box-shadow: 0 8px 24px rgba(10,58,127,.35); }
+    .lx-time div { flex: 1; text-align: center; position: relative; color: #fff; }
+    .lx-time div + div::before { content: ''; position: absolute; left: 0; top: 15%; height: 70%; width: 1px; background: rgba(0,0,0,.15); }
+    .lx-time p { font-size: 24px; font-weight: 700; line-height: 120%; letter-spacing: 1px; font-family: Ubuntu, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+    .lx-time span { font-size: 10px; display: block; line-height: 150%; }
+    .lx-status { margin-top: 12px; text-align: center; font-size: 11px; line-height: 150%; }
+    .lx-note { margin-top: 6px; text-align: center; font-size: 10px; font-weight: 500; line-height: 140%; color: #666; }
+    .lx-stats { margin-top: 16px; border-top: 1px solid #e6e6e6; border-bottom: 1px solid #e6e6e6; padding: 12px 0; display: grid; gap: 4px; }
+    .lx-stats div { display: flex; justify-content: space-between; font-size: 10px; font-weight: 600; line-height: 143%; }
+    .lx-stats span:last-child { color: #666; font-family: Ubuntu, Arial, sans-serif; font-variant-numeric: tabular-nums; }
+    .lx-foot { padding: 0 16px 16px; display: flex; flex-direction: column; align-items: center; }
+    .lx-foot p { font-size: 9px; line-height: 150%; }
+    .lx-foot p b { font-weight: 600; }
+    .lx-rate { margin-top: 8px; display: flex; gap: 4px; align-items: center; font-size: 8px; font-weight: 600; }
+    .lx-rate img { width: 12px; height: 12px; }
+    .lx-rate a { color: #2368cb; font-weight: 700; text-decoration: none; }
+    .lx-tea { width: 100%; margin-top: 10px; padding: 4px 6px 4px 8px; display: flex; align-items: center; gap: 7px; border-radius: 999px; color: #c2620f; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.35); text-decoration: none; font-size: 10px; font-weight: 700; }
+    .lx-tea small { font-size: 9px; font-weight: 500; color: #666; flex: 1; }
+    .float { position: absolute; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px rgba(20,17,43,.12); padding: 10px 14px; font-size: .8rem; font-weight: 600; display: flex; align-items: center; gap: 10px; animation: bob 6s ease-in-out infinite; text-align: left; }
+    .float i { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; font-style: normal; font-size: 1rem; }
+    .float small { display: block; font-size: .7rem; color: var(--muted); font-weight: 500; }
+    .f1 { left: -40px; top: 150px; } .f1 i { background: #ecfdf5; }
+    .f2 { left: 60px; bottom: -26px; animation-delay: -3s; } .f2 i { background: #fff7ed; }
+    @keyframes bob { 50% { transform: translateY(-8px); } }
+
+    /* Sections */
+    section { padding: 110px 0; }
+    .eyebrow { display: inline-block; font-family: var(--mono); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--brand); margin-bottom: 14px; }
+    h2 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.08; letter-spacing: -.04em; font-weight: 800; }
+    .head { max-width: 720px; margin-bottom: 56px; }
+    .head.c { text-align: center; margin-left: auto; margin-right: auto; }
+    .head p { color: var(--ink-2); font-size: 1.1rem; margin-top: 16px; }
+
+    /* Stats strip */
+    .strip { padding: 36px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; }
+    .strip .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; text-align: center; }
+    .strip strong { display: block; font-size: 2rem; font-weight: 800; letter-spacing: -.03em; }
+    .strip span { color: var(--muted); font-size: .9rem; font-weight: 500; }
+
+    /* Before / after */
+    .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .vs > div { border-radius: var(--radius); padding: 34px; border: 1px solid var(--line); background: #fff; }
+    .vs h3 { font-size: 1.2rem; letter-spacing: -.02em; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+    .vs h3 i { font-style: normal; width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; font-size: .95rem; }
+    .before h3 i { background: #fef2f2; color: var(--bad); }
+    .after { background: linear-gradient(160deg, #fff, var(--brand-soft)) !important; border-color: #d9d1ff !important; }
+    .after h3 i { background: var(--brand); color: #fff; }
+    .scratch { font-family: var(--mono); font-size: .85rem; line-height: 1.9; color: var(--ink-2); background: #fafafa; border: 1px dashed #e5e5e5; border-radius: 14px; padding: 18px 20px; }
+    .scratch s { color: #c2c0cf; }
+    .scratch .err { color: var(--bad); font-weight: 700; }
+    .answer { background: #fff; border: 1px solid #e3dcff; border-radius: 14px; padding: 22px; display: grid; gap: 12px; }
+    .answer div { display: flex; justify-content: space-between; font-size: .95rem; color: var(--ink-2); }
+    .answer b { font-family: var(--mono); color: var(--ink); }
+    .answer .big { font-size: 1.1rem; padding-top: 12px; border-top: 1px solid var(--line); }
+    .answer .big b { color: var(--brand-ink); font-size: 1.25rem; }
+    .vs ul { list-style: none; margin-top: 18px; display: grid; gap: 8px; font-size: .94rem; color: var(--ink-2); }
+    .before li::before { content: '✕'; color: var(--bad); font-weight: 800; margin-right: 10px; }
+    .after li::before { content: '✓'; color: var(--ok); font-weight: 800; margin-right: 10px; }
+
+    /* Bento features */
+    .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+    .tile { grid-column: span 2; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+    .tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+    .tile.w3 { grid-column: span 3; } .tile.w4 { grid-column: span 4; }
+    .tile.dark { background: radial-gradient(circle at 85% 0%, rgba(167,139,250,.35), transparent 50%), var(--ink); color: #fff; border-color: transparent; }
+    .tile.dark p { color: #bdb8da; }
+    .ico { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; background: var(--brand-soft); color: var(--brand-ink); margin-bottom: 18px; }
+    .ico svg { width: 22px; height: 22px; }
+    .tile.dark .ico { background: rgba(255,255,255,.1); color: #fff; }
+    .tile h3 { font-size: 1.15rem; letter-spacing: -.02em; margin-bottom: 8px; }
+    .tile p { color: var(--ink-2); font-size: .96rem; }
+    .viz { margin-top: 22px; }
+    .punches { display: flex; gap: 8px; flex-wrap: wrap; }
+    .punches span { font-family: var(--mono); font-size: .75rem; padding: 6px 10px; border-radius: 8px; background: #f6f4ff; border: 1px solid #e7e1ff; color: var(--brand-ink); }
+    .punches span.dup { text-decoration: line-through; opacity: .45; }
+    .punches span.loc { background: #ecfeff; border-color: #cffafe; color: #0e7490; }
+    .tick { font-family: var(--mono); font-size: 2.4rem; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+    .tick small { font-size: .9rem; color: #bdb8da; margin-left: 10px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 500; }
+    .days { display: flex; gap: 8px; }
+    .days span { flex: 1; text-align: center; padding: 10px 6px; border-radius: 10px; border: 1px solid var(--line); font-size: .78rem; font-weight: 700; color: var(--ink-2); }
+    .days span.on { border-color: var(--brand); background: var(--brand-soft); color: var(--brand-ink); }
+    .days small { display: block; font-family: var(--mono); font-weight: 500; color: var(--muted); }
+    .swatches { display: flex; gap: 8px; }
+    .swatches button { width: 28px; height: 28px; border-radius: 7px; border: 0; background: var(--c); cursor: pointer; position: relative; transition: transform .15s; }
+    .swatches button:hover { transform: scale(1.1); }
+    .swatches button.on { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--c); }
+    .swatches button.on::after { content: ''; position: absolute; left: 10px; top: 6px; width: 6px; height: 11px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .mode { border-radius: 12px; padding: 10px; border: 1px solid #e6e6e6; }
+    .mode.light { background: #f8f9fa; }
+    .mode.dark { background: #13212f; border-color: #2b3d50; }
+    .mode .bar { display: flex; justify-content: space-around; background: var(--tc); transition: background .3s; border-radius: 8px; padding: 6px 4px; box-shadow: 0 4px 12px rgba(10,58,127,.3); }
+    .mode.dark .bar { box-shadow: 0 4px 12px rgba(0,0,0,.45); }
+    .mode .bar b { color: #fff; font-family: Ubuntu, Arial, sans-serif; font-size: .85rem; font-weight: 700; }
+    .mode small { display: block; text-align: center; margin-top: 6px; font-size: .7rem; font-weight: 600; color: #666; }
+    .mode.dark small { color: #9aa7b4; }
+    .toggle { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border-radius: 12px; background: #fffbeb; border: 1px solid #fde68a; font-size: .85rem; font-weight: 600; color: #92400e; }
+    .sw { width: 38px; height: 22px; border-radius: 99px; background: var(--brand); position: relative; }
+    .sw::after { content: ''; position: absolute; right: 3px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; }
+
+    /* Steps */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: s; position: relative; }
+    .steps::before { content: ''; position: absolute; top: 28px; left: 16%; right: 16%; border-top: 2px dashed #d9d1ff; z-index: 0; }
+    .step { text-align: center; position: relative; z-index: 1; }
+    .step::before { counter-increment: s; content: counter(s); width: 56px; height: 56px; margin: 0 auto 20px; border-radius: 18px; display: grid; place-items: center; font-weight: 800; font-size: 1.25rem; background: #fff; color: var(--brand-ink); border: 2px solid #d9d1ff; box-shadow: 0 0 0 8px var(--bg); }
+    .step:last-child::before { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .step h3 { font-size: 1.15rem; margin-bottom: 8px; letter-spacing: -.02em; }
+    .step p { color: var(--ink-2); max-width: 300px; margin: 0 auto; font-size: .96rem; }
+
+    /* Who + privacy */
+    .split { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; align-items: stretch; }
+    .who { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 36px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .chips span { padding: 10px 16px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); font-weight: 600; font-size: .9rem; color: var(--ink-2); }
+    .privacy { border-radius: var(--radius); padding: 36px; background: linear-gradient(160deg, #10b981, #059669); color: #fff; position: relative; overflow: hidden; }
+    .privacy::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; border-radius: 50%; border: 36px solid rgba(255,255,255,.1); }
+    .privacy h3 { font-size: 1.5rem; letter-spacing: -.03em; margin: 8px 0 12px; }
+    .privacy p { color: #d1fae5; }
+    .privacy ul { list-style: none; margin-top: 18px; display: grid; gap: 8px; font-weight: 600; }
+    .privacy li::before { content: '✓'; margin-right: 10px; }
+    .privacy a { color: #fff; }
+
+    /* Changelog */
+    .new { display: flex; gap: 28px; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 34px; }
+    .ver { flex: none; font-family: var(--mono); font-weight: 700; color: var(--brand-ink); background: var(--brand-soft); padding: 8px 14px; border-radius: 10px; font-size: .9rem; }
+    .new h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .new ul { margin-left: 18px; color: var(--ink-2); }
+    .new li { margin-bottom: 4px; }
+
+    /* FAQ */
+    .faq { max-width: 820px; margin: 0 auto; }
+    details { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 4px; font-weight: 700; font-size: 1.08rem; letter-spacing: -.01em; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: ''; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--brand-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234c2fd6' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center/14px no-repeat; transition: transform .2s; }
+    details[open] summary::after { transform: rotate(45deg); }
+    details p { padding: 0 4px 24px; color: var(--ink-2); max-width: 720px; }
+
+    /* Final CTA */
+    .final { position: relative; overflow: hidden; border-radius: 32px; padding: 80px 32px; text-align: center; color: #fff; background: radial-gradient(circle at 20% 0%, rgba(167,139,250,.6), transparent 45%), radial-gradient(circle at 90% 100%, rgba(56,189,248,.35), transparent 45%), var(--brand-ink); }
+    .final img { width: 72px; height: 72px; margin: 0 auto 22px; filter: drop-shadow(0 10px 30px rgba(0,0,0,.25)); }
+    .final h2 { max-width: 640px; margin: 0 auto; }
+    .final p { color: #ddd6fe; margin: 16px auto 32px; max-width: 520px; font-size: 1.1rem; }
+    .final .btn-white { background: #fff; color: var(--brand-ink); box-shadow: 0 14px 40px rgba(0,0,0,.2); }
+    .final .btn-white:hover { transform: translateY(-2px); }
+
+    footer { padding: 48px 0 56px; color: var(--muted); font-size: .88rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; }
+    footer a { color: var(--ink-2); }
+    footer .disc { flex-basis: 100%; font-size: .8rem; padding-top: 20px; border-top: 1px solid var(--line); }
+
+
+    /* Buy me a tea */
+    .tea { display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; padding: 40px 44px; border-radius: 28px; background: linear-gradient(135deg, #fff7ed, #fef3c7); border: 1px solid #fde3b0; position: relative; overflow: hidden; }
+    .tea::after { content: ''; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(251,191,36,.25), transparent 70%); }
+    .cup { position: relative; width: 120px; height: 120px; flex: none; }
+    .cup svg { width: 100%; height: 100%; overflow: visible; }
+    .steam path { fill: none; stroke: #d6a96b; stroke-width: 4; stroke-linecap: round; opacity: 0; animation: steam 3s ease-in-out infinite; }
+    .steam path:nth-child(2) { animation-delay: 1s; } .steam path:nth-child(3) { animation-delay: 2s; }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(8px); } 40% { opacity: .9; } 100% { opacity: 0; transform: translateY(-14px); } }
+    .tea h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); color: #431407; }
+    .tea p { color: #7c4a1e; margin-top: 10px; max-width: 520px; }
+    .btn-tea { background: #ffdd00; color: #1f1300; border: 2px solid #1f1300; box-shadow: 4px 4px 0 #1f1300; position: relative; z-index: 1; }
+    .btn-tea:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 #1f1300; }
+    .btn-tea span { font-size: 1.3rem; line-height: 1; }
+    @media (max-width: 900px) { .tea { grid-template-columns: 1fr; text-align: center; padding: 36px 26px; gap: 22px; } .cup { margin: 0 auto; } .tea p { margin-left: auto; margin-right: auto; } }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    @media (max-width: 1100px) { .popup { right: 12px; } .f1 { left: 8px; } }
+    @media (max-width: 900px) {
+      .links a:not(.btn) { display: none; }
+      .page { grid-template-columns: 1fr; } .side { display: none; }
+      .popup { position: relative; top: 0; right: 0; margin: -120px auto 0; }
+      .f1, .f2 { display: none; }
+      .vs, .split { grid-template-columns: 1fr; }
+      .bento { grid-template-columns: 1fr 1fr; }
+      .tile, .tile.w3, .tile.w4 { grid-column: span 2; }
+      .steps { grid-template-columns: 1fr; gap: 40px; } .steps::before { display: none; }
+      .strip .wrap { grid-template-columns: 1fr 1fr; gap: 28px; }
+      section { padding: 80px 0; }
+    }
+    @media (max-width: 560px) {
+      .row { grid-template-columns: 70px 1fr 56px; gap: 10px; }
+      .log { padding: 18px; }
+      .cta .btn { flex: 1 1 100%; }
+      .new { flex-direction: column; gap: 14px; padding: 26px; }
+      .vs > div, .who, .privacy { padding: 26px; }
+      .final { padding: 60px 22px; border-radius: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .ring .val { stroke-dashoffset: 122; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header id="hdr">
+    <div class="wrap nav">
+      <a class="brand" href="/logix/"><img src="icon.png" alt="Logix icon" width="34" height="34">Logix</a>
+      <nav class="links" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-brand btn-sm" href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">Add to Chrome</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <a class="badge" href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener"><b>New in v1.3.2</b> Pending remote clock-ins + theme matching →</a>
+        <h1>Know exactly when your <span class="hl">Keka day ends<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C 80 2, 220 2, 298 7" stroke="#c4b5fd" stroke-width="5" fill="none" stroke-linecap="round"/></svg></span></h1>
+        <p class="sub">Logix is the free Keka time tracker and work hours calculator. Open your attendance page, click once, and see total hours, a live counter and your exact log-off time. No spreadsheets, no mental math.</p>
+        <div class="cta">
+          <a class="btn btn-brand btn-lg" href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff" fill-opacity=".25"/><circle cx="12" cy="12" r="4.2" fill="#fff"/><path d="M12 7.8h8.6M8.4 14.1 4.1 6.6M15.6 14.1l-4.3 7.5" stroke="#fff" stroke-width="2"/></svg>
+            Add to Chrome — it's free
+          </a>
+          <a class="btn btn-line btn-lg" href="#how">See how it works</a>
+        </div>
+        <div class="trust"><span>No login</span><span>No data collected</span><span>Works in Chrome, Edge &amp; Brave</span></div>
+
+        <!-- Product mockup -->
+        <div class="stage" aria-label="Logix running on a Keka attendance page">
+          <div class="browser" aria-hidden="true">
+            <div class="chrome">
+              <div class="dots"><i></i><i></i><i></i></div>
+              <div class="url">yourcompany.keka.com/#/me/attendance/logs</div>
+              <div class="ext"><img src="icon.png" alt=""></div>
+            </div>
+            <div class="page">
+              <div class="side"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="log">
+                <h4>Attendance logs</h4>
+                <p>Last 5 days · multiple locations</p>
+                <div class="row"><span class="d">Mon</span><div class="tl"><b style="left:4%;width:30%"></b><b style="left:38%;width:52%"></b></div><span class="h">9h 02m</span></div>
+                <div class="row"><span class="d">Tue</span><div class="tl"><b style="left:6%;width:26%"></b><b style="left:36%;width:22%"></b><b class="r" style="left:62%;width:28%"></b></div><span class="h">8h 41m</span></div>
+                <div class="row"><span class="d">Wed</span><div class="tl"><b style="left:3%;width:42%"></b><b style="left:49%;width:44%"></b></div><span class="h">9h 18m</span></div>
+                <div class="row"><span class="d">Thu</span><div class="tl"><b style="left:8%;width:40%"></b></div><span class="h">4h 36m</span></div>
+                <div class="row today"><span class="d">Today</span><div class="tl"><b style="left:5%;width:28%"></b><b style="left:37%;width:30%"></b></div><span class="h">--</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="popup" id="lx">
+            <div class="lx-h">
+              <b>Logix: Keka Time Tracker</b>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#814bff" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M13.77 2.15C13.4 2 12.93 2 12 2s-1.4 0-1.77.15a2 2 0 0 0-1.08 1.08c-.1.23-.13.49-.14.87a1.63 1.63 0 0 1-.8 1.35 1.63 1.63 0 0 1-1.56.01c-.34-.18-.58-.28-.82-.31a2 2 0 0 0-1.48.4c-.32.24-.55.64-1.01 1.45-.47.8-.7 1.21-.75 1.6a2 2 0 0 0 .4 1.48c.14.19.35.35.67.56.47.3.78.8.78 1.36s-.3 1.06-.78 1.36c-.32.2-.53.36-.67.56a2 2 0 0 0-.4 1.48c.05.39.28.8.75 1.6.46.8.69 1.21 1.01 1.45a2 2 0 0 0 1.48.4c.24-.03.48-.13.82-.31a1.63 1.63 0 0 1 1.57.01c.48.28.77.8.79 1.35.01.38.05.64.14.87a2 2 0 0 0 1.08 1.08c.37.15.84.15 1.77.15s1.4 0 1.77-.15a2 2 0 0 0 1.08-1.08c.1-.23.13-.49.14-.87.02-.56.31-1.07.79-1.35a1.63 1.63 0 0 1 1.57-.01c.34.18.58.28.82.31a2 2 0 0 0 1.48-.4c.32-.24.55-.64 1.01-1.45.47-.8.7-1.21.75-1.6a2 2 0 0 0-.4-1.48c-.14-.19-.35-.35-.67-.56a1.6 1.6 0 0 1-.78-1.36c0-.56.3-1.06.78-1.36.32-.2.53-.36.67-.56a2 2 0 0 0 .4-1.48c-.05-.39-.28-.8-.75-1.6-.46-.8-.69-1.21-1.01-1.45a2 2 0 0 0-1.48-.4c-.24.03-.48.13-.82.31a1.63 1.63 0 0 1-1.57-.01 1.63 1.63 0 0 1-.79-1.35c-.01-.38-.05-.64-.14-.87a2 2 0 0 0-1.08-1.08Z"/></svg>
+            </div>
+            <div class="lx-body">
+              <div class="lx-tabs" role="tablist" aria-label="Day type">
+                <button class="on" data-t="full" type="button">Full Day</button>
+                <button data-t="half" type="button">Half Day</button>
+                <button data-t="partial" type="button">Partial Day</button>
+              </div>
+              <div class="lx-time">
+                <div><p id="lx-h">06</p><span>Hours</span></div>
+                <div><p id="lx-m">12</p><span>Minutes</span></div>
+                <div><p id="lx-s">48</p><span>Seconds</span></div>
+              </div>
+              <div class="lx-status" id="lx-status">Full day wrapping up at <strong>7:04 PM!</strong></div>
+              <div class="lx-note">1 remote request awaiting approval</div>
+              <div class="lx-stats">
+                <div><span>Total time</span><span id="lx-total">07h 02m 10s</span></div>
+                <div><span>Effective time</span><span id="lx-eff">06h 12m 48s</span></div>
+                <div><span>Break used</span><span>00h 49m 22s</span></div>
+                <div><span>Pending approval</span><span>1h 10m (included)</span></div>
+              </div>
+            </div>
+            <div class="lx-foot">
+              <p>Made with ❣️ by <b>Dilpesh</b>, <b>Piyush</b>, <b>Pratik</b></p>
+              <div class="lx-rate"><img src="star.png" alt=""><span>Rate this extension</span><a href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">Rate Now</a><img src="star.png" alt=""></div>
+              <a class="lx-tea" href="https://buymeatea.online/dilpesh" target="_blank" rel="noopener">🍵 Buy us a tea <small>· say thanks</small> ↗</a>
+            </div>
+          </div>
+
+          <div class="float f1" aria-hidden="true"><i>🏢</i><div>2 locations merged<small>duplicates removed</small></div></div>
+          <div class="float f2" aria-hidden="true"><i>🏠</i><div>Remote punch counted<small>awaiting approval</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="strip">
+      <div class="wrap">
+        <div><strong><img src="star.png" alt="" width="26" height="26" style="display:inline-block;vertical-align:-3px;margin-right:6px">5.0</strong><span>from 18 ratings</span></div>
+        <div><strong>590+</strong><span>Keka users</span></div>
+        <div><strong>1 click</strong><span>to your log-off time</span></div>
+        <div><strong>150 KB</strong><span>tiny &amp; fast</span></div>
+      </div>
+    </div>
+
+    <!-- BEFORE / AFTER -->
+    <section>
+      <div class="wrap">
+        <div class="head c reveal">
+          <span class="eyebrow">The problem</span>
+          <h2>Stop adding up Keka punches by hand</h2>
+          <p>Multiple punches, two offices, a remote request still pending, and a 45 minute lunch. When can you actually leave?</p>
+        </div>
+        <div class="vs">
+          <div class="before reveal">
+            <h3><i>✕</i> Without Logix</h3>
+            <div class="scratch">
+              09:12 → 13:05 = 3h 53m<br>
+              13:48 → <s>15:20</s> 15:22 = 1h 34m<br>
+              <s>13:48 (dup, office B)</s> ???<br>
+              remote 15:40 → ... pending?<br>
+              9h − 5h 27m − lunch = <span class="err">wrong again</span>
+            </div>
+            <ul><li>Scrolling punch logs and doing clock math</li><li>Double-counting punches from two biometric machines</li><li>Guessing whether remote time counts yet</li></ul>
+          </div>
+          <div class="after reveal">
+            <h3><i>✓</i> With Logix</h3>
+            <div class="answer">
+              <div><span>Total worked</span><b>6h 12m</b></div>
+              <div><span>Lunch deducted</span><b>45m</b></div>
+              <div><span>Remote pending</span><b>1h 10m</b></div>
+              <div class="big"><span>You can leave at</span><b>7:04 PM</b></div>
+            </div>
+            <ul><li>One click on your attendance page</li><li>Punches merged across locations, no duplicates</li><li>Remote clock-ins handled your way</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" style="padding-top:20px">
+      <div class="wrap">
+        <div class="head reveal">
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need to track Keka work hours</h2>
+          <p>Logix reads the punches already on your Keka attendance log and turns them into numbers you can act on.</p>
+        </div>
+        <div class="bento">
+          <article class="tile w4 dark reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div>
+            <h3>Live counter &amp; exact day-end time</h3>
+            <p>A real-time hours, minutes and seconds counter, plus the exact time your full day or half day ends.</p>
+            <div class="viz"><div class="tick" id="tick2">06:12:48<small>→ leave at 7:04 PM</small></div></div>
+          </article>
+          <article class="tile reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+            <h3>One-click calculation</h3>
+            <p>Click the icon on your attendance page. Nothing to type in, nothing to set up.</p>
+          </article>
+          <article class="tile w3 reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg></div>
+            <h3>Multi-location tracking</h3>
+            <p>Merges punches from several Keka biometric machines and offices into one total, with no duplicates.</p>
+            <div class="viz punches"><span>09:12 A</span><span class="loc">13:05 B</span><span class="loc">13:48 B</span><span class="dup">13:48 A</span><span>15:22 A</span></div>
+          </article>
+          <article class="tile w3 reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg></div>
+            <h3>Remote clock-in support</h3>
+            <p>Choose whether pending remote punches count. See how much time awaits approval and who must approve it.</p>
+            <div class="viz toggle"><span>Count pending remote time</span><span class="sw"></span></div>
+          </article>
+          <article class="tile reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 11h18M5 11a7 7 0 0 0 14 0M12 4v3"/></svg></div>
+            <h3>Lunch break deduction</h3>
+            <p>Set your lunch length once and Logix subtracts it automatically every day.</p>
+          </article>
+          <article class="tile reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+            <h3>Full, half &amp; partial days</h3>
+            <p>Each day type has its own target, so wrap-up time is right on short days too.</p>
+            <div class="viz days"><span class="on">Full<small>8h</small></span><span>Half<small>4h</small></span><span>Partial<small>2h</small></span></div>
+          </article>
+          <article class="tile reveal">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 9 9c0-1-1-1.5-2-1.5h-2.5a2 2 0 0 1-1.5-3.3c.8-1 .2-4.2-3-4.2z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/></svg></div>
+            <h3>Matches your Keka theme</h3>
+            <p>Follows your portal's theme color and light or dark mode, and remembers it across tabs.</p>
+            <div class="viz swatches" role="radiogroup" aria-label="Keka theme colour">
+              <button type="button" class="on" style="--c:#5746af" aria-label="Purple" title="Purple"></button>
+              <button type="button" style="--c:#0b68cb" aria-label="Blue" title="Blue"></button>
+              <button type="button" style="--c:#b64f79" aria-label="Pink" title="Pink"></button>
+              <button type="button" style="--c:#5ca177" aria-label="Green" title="Green"></button>
+              <button type="button" style="--c:#e1983d" aria-label="Orange" title="Orange"></button>
+            </div>
+            <div class="viz modes" id="modes" style="--tc:#5746af;margin-top:14px">
+              <div class="mode light"><span class="bar"><b>06</b><b>12</b><b>48</b></span><small>Light</small></div>
+              <div class="mode dark"><span class="bar"><b>06</b><b>12</b><b>48</b></span><small>Dark</small></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section id="how" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+      <div class="wrap">
+        <div class="head c reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>Calculate your Keka hours in 3 steps</h2>
+          <p>No account, no configuration. If you can open Keka, you can use Logix.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Install Logix</h3><p>Add it free from the Chrome Web Store. Works in Edge, Brave and other Chromium browsers.</p></div>
+          <div class="step reveal"><h3>Open Keka attendance</h3><p>Go to your attendance log in the Keka portal, just like you do every day.</p></div>
+          <div class="step reveal"><h3>Click the Logix icon</h3><p>See total hours, a live counter and the exact time your day wraps up.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO + PRIVACY -->
+    <section>
+      <div class="wrap split">
+        <div class="who reveal">
+          <span class="eyebrow">Who it's for</span>
+          <h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Built for anyone who clocks in on Keka</h2>
+          <p style="color:var(--ink-2);margin-top:12px">One office, several offices, or your living room: Logix gives you one accurate number.</p>
+          <div class="chips"><span>Keka HR employees</span><span>Remote workers</span><span>Hybrid teams</span><span>Multi-office companies</span><span>Biometric attendance</span><span>Flexible schedules</span></div>
+        </div>
+        <div class="privacy reveal">
+          <span class="eyebrow" style="color:#d1fae5">Privacy</span>
+          <h3>Your data never leaves your browser</h3>
+          <p>Logix reads attendance only from your own Keka page, on your device.</p>
+          <ul><li>No login or account</li><li>Settings stored locally</li><li>Zero data collected or sold</li></ul>
+          <p style="margin-top:18px;font-size:.88rem"><a href="http://bit.ly/3GLGUMh" target="_blank" rel="noopener">Read the privacy policy →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUY ME A TEA -->
+    <section id="support" style="padding-top:0">
+      <div class="wrap">
+        <div class="tea reveal">
+          <div class="cup" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <g class="steam"><path d="M44 30c-6-8 6-12 0-20"/><path d="M60 30c-6-8 6-12 0-20"/><path d="M76 30c-6-8 6-12 0-20"/></g>
+              <ellipse cx="60" cy="104" rx="44" ry="7" fill="#f5d7a8"/>
+              <path d="M24 44h72v26a30 30 0 0 1-30 30H54a30 30 0 0 1-30-30z" fill="#fff" stroke="#431407" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M96 52h6a12 12 0 0 1 0 24h-8" fill="none" stroke="#431407" stroke-width="4" stroke-linecap="round"/>
+              <path d="M28 52h64v14a24 24 0 0 1-24 24H52a24 24 0 0 1-24-24z" fill="#c2702a"/>
+              <path d="M58 52v-8M58 44l-6 -6h12z" fill="#7c5cff" stroke="#7c5cff" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h2>Logix saves you time. Buy me a tea? ☕</h2>
+            <p>Logix is free, with no ads and no tracking, and we build it in our spare time. If it saves you a few minutes of punch math every day, a cup of tea helps keep updates coming.</p>
+          </div>
+          <a class="btn btn-tea btn-lg" href="https://buymeatea.online/dilpesh" target="_blank" rel="noopener"><span>🍵</span> Buy me a tea</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHANGELOG -->
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="new reveal">
+          <span class="ver">v1.3.2</span>
+          <div>
+            <h3>What's new</h3>
+            <ul>
+              <li>Pending remote clock-ins awaiting approval in Keka can now count toward total hours and wrap-up time.</li>
+              <li>Automatic theme matching: Logix follows your Keka portal's theme color and light/dark mode.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="padding-top:20px">
+      <div class="wrap">
+        <div class="head c reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>How do I calculate my work hours in Keka?</summary>
+            <p>Install Logix from the Chrome Web Store, open your Keka attendance page and click the Logix icon. It reads your punches and shows total hours worked and the time your day ends, with no manual addition.</p>
+          </details>
+          <details>
+            <summary>Does Logix handle multiple office locations and biometric machines?</summary>
+            <p>Yes. Logix combines punches from several Keka biometric machines into one total without counting duplicates.</p>
+          </details>
+          <details>
+            <summary>Does Logix count remote clock-ins that are pending approval?</summary>
+            <p>Yes, optionally. You can choose in Settings whether pending remote clock-ins count toward your total hours and wrap-up time. Logix also shows how much time is pending and who needs to approve it.</p>
+          </details>
+          <details>
+            <summary>Is Logix free and is my data safe?</summary>
+            <p>Logix is free. It reads attendance data only from your own Keka page inside your browser, stores settings locally, and does not collect or send your data anywhere. Read the <a href="http://bit.ly/3GLGUMh" target="_blank" rel="noopener">privacy policy</a>.</p>
+          </details>
+          <details>
+            <summary>Is Logix an official Keka product?</summary>
+            <p>No. Logix is an independent tool and is not affiliated with or endorsed by Keka Technologies.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="final reveal">
+          <img src="icon.png" alt="" width="72" height="72">
+          <h2>Your log-off time, one click away</h2>
+          <p>Join hundreds of Keka users who never do punch math again.</p>
+          <a class="btn btn-white btn-lg" href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">Add Logix to Chrome, free</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Logix · built by <a href="/">Dilpesh Badarshahi</a></span>
+      <span><a href="https://buymeatea.online/dilpesh" target="_blank" rel="noopener">🍵 Buy me a tea</a> · <a href="http://bit.ly/3GLGUMh" target="_blank" rel="noopener">Privacy policy</a> · <a href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">Chrome Web Store</a></span>
+      <span class="disc">Logix is an independent tool and is not affiliated with or endorsed by Keka Technologies. Keka is a trademark of its respective owner.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var hdr = document.getElementById('hdr');
+      var onScroll = function () { hdr.classList.toggle('scrolled', window.scrollY > 8); };
+      onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Popup replica: live effective time + day-type tabs (defaults 8h / 4h / 2h)
+      var s = 6 * 3600 + 12 * 60 + 48, brk = 49 * 60 + 22;
+      var p = function (n) { return String(n).padStart(2, '0'); };
+      var $ = function (id) { return document.getElementById(id); };
+      var tick2 = $('tick2');
+      var targets = { full: 8, half: 4, partial: 2 }, names = { full: 'Full day', half: 'Half day', partial: 'Partial day' };
+      var day = 'full';
+      var now = new Date(); now.setHours(17, 16, 48, 0); // demo clock so the end time reads 7:04 PM
+      function hm(sec) { return p(Math.floor(sec / 3600)) + 'h ' + p(Math.floor(sec % 3600 / 60)) + 'm ' + p(sec % 60) + 's'; }
+      function render() {
+        $('lx-h').textContent = p(Math.floor(s / 3600));
+        $('lx-m').textContent = p(Math.floor(s % 3600 / 60));
+        $('lx-s').textContent = p(s % 60);
+        $('lx-eff').textContent = hm(s);
+        $('lx-total').textContent = hm(s + brk);
+        tick2.firstChild.nodeValue = p(Math.floor(s / 3600)) + ':' + p(Math.floor(s % 3600 / 60)) + ':' + p(s % 60);
+        var left = targets[day] * 3600 - s;
+        if (left <= 0) { $('lx-status').innerHTML = '<strong>And That\u2019s a Wrap!  \ud83d\ude04 \u2705 \ud83c\udf89</strong>'; return; }
+        var end = new Date(now.getTime() + left * 1000);
+        var t = end.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+        $('lx-status').innerHTML = names[day] + ' wrapping up at <strong>' + t + '!</strong>';
+      }
+      document.querySelectorAll('.lx-tabs button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('.lx-tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
+          day = b.dataset.t; render();
+        });
+      });
+      render();
+      setInterval(function () { s++; now = new Date(now.getTime() + 1000); render(); }, 1000);
+
+      document.querySelectorAll('.swatches button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('.swatches button').forEach(function (x) { x.classList.toggle('on', x === b); });
+          document.getElementById('modes').style.setProperty('--tc', b.style.getPropertyValue('--c'));
+        });
+      });
+
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (en) {
+        en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } });
+      }, { threshold: 0.12 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>

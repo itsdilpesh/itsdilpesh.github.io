@@ -1,0 +1,14 @@
+# Dilpesh Badarshahi
+
+> Full-stack developer and Tech Lead with 11+ years building scalable web platforms (Node.js, NestJS, Laravel, React, Next.js) and 6+ years leading engineering teams. Creator of Logix, a free Chrome extension for Keka users.
+
+## Pages
+
+- [Developer profile](https://itsdilpesh.github.io/): background, skills, featured work and contact
+- [Logix: Keka Time Tracker](https://itsdilpesh.github.io/logix/): free Chrome extension that calculates Keka work hours in one click, showing total hours, a live counter and the exact time the full or half day ends. Supports remote clock-ins (including pending approvals), multi-location biometric punches, lunch deduction and full/half/partial day targets. Independent tool, not affiliated with Keka Technologies.
+
+## Links
+
+- [Logix on the Chrome Web Store](https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm)
+- [LinkedIn](https://www.linkedin.com/in/dilpesh-badarshahi/)
+- [GitHub](https://github.com/itsdilpesh)
