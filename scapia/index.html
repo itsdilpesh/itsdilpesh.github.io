@@ -25,8 +25,8 @@
       "@type": "WebPage",
       "@id": "https://itsdilpesh.github.io/scapia/#webpage",
       "url": "https://itsdilpesh.github.io/scapia/",
-      "name": "Scapia Card Referral Link: ₹1,000 Off Your First Flight",
-      "description": "Apply for the Scapia credit card with a referral link and get ₹1,000 off your first flight. See the airport perks, the spend needed and how to apply.",
+      "name": "Scapia Card Referral Link and First Flight Offer",
+      "description": "Apply for the Scapia credit card with a referral link. See the first flight offer, the airport perks, the spend needed and how to apply.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@id": "https://itsdilpesh.github.io/#website"
@@ -46,10 +46,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I get ₹1,000 off my first flight?",
+          "name": "How do I get the first flight offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Apply through my referral link, then book your first flight within your first month. Check the offer shown in the Scapia app before you book, because offers can change."
+            "text": "Apply through my referral link, then book your first flight within the time limit shown in the Scapia app. Offers can change every month, so check the current one before you book."
           }
         },
         {
@@ -109,6 +109,7 @@
     .trail { position: absolute; top: 0; right: 0; width: 34%; height: 100%; }
     .trail path { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-dasharray: 3 12; stroke-linecap: round; opacity: .35; }
     .hero .wrap { position: relative; }
+    .month { display: inline-block; background: var(--ink); color: #fff; font-weight: 700; font-size: .95rem; padding: 6px 16px; border-radius: 999px; margin-bottom: 20px; }
     h1 { font-size: clamp(3rem, 9.4vw, 7.2rem); line-height: .98; letter-spacing: -.03em; font-weight: 800; max-width: 9em; text-wrap: balance; }
     .sub { max-width: 34em; margin: 26px 0 30px; font-size: 1.18rem; }
     .actions { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -177,14 +178,19 @@
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
   </style>
 </head>
-<body>
+<!-- MONTHLY UPDATE: 1) set data-offer-ends to the last day of the month (or the offer's end date)
+     2) change the month in .month  3) if the amount changed, replace it in <title>, the description
+     and og: tags, the h1, "Your discount" and the footer.
+     After data-offer-ends, every data-after text below replaces the offer automatically. -->
+<body data-offer-ends="2026-12-31T23:59:59+05:30">
   <header class="top"><div class="wrap"><a href="/">← Dilpesh Badarshahi</a><span>Personal referral page. Not Scapia's website.</span></div></header>
   <main>
     <div class="hero">
       <svg class="trail" viewBox="780 0 420 600" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M800 600C1010 520 1150 380 1060 270S880 250 950 350 1150 270 1230 20"/></svg>
       <div class="wrap">
-        <h1>₹1,000 off your first flight</h1>
-        <p class="sub">I use the Scapia credit card for its airport perks. Apply with my link, then book your first flight within your first month.</p>
+        <p class="month" data-after="Offers change every month">Offer for December 2026</p>
+        <h1 data-after="A welcome offer on your first flight">₹1,000 off your first flight</h1>
+        <p class="sub" data-after="I use the Scapia credit card for its airport perks. Open my link to see this month's first flight offer.">I use the Scapia credit card for its airport perks. Apply with my link, then book your first flight within your first month.</p>
         <div class="actions">
           <a class="btn dark" href="https://apply.scapia.cards/landing_page?referral_code=u3kowc" target="_blank" rel="sponsored nofollow noopener">Apply with my link</a>
         </div>
@@ -198,8 +204,8 @@
           <div class="route"><span>Home</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.5 12c0-.9-.8-1.6-1.8-1.6h-5.2L9.6 2.5H7.5l2.4 7.9H5L3.2 8H1.8l1 4-1 4h1.4L5 13.6h4.9l-2.4 7.9h2.1l4.9-7.9h5.2c1 0 1.8-.7 1.8-1.6z"/></svg></i><span>Away</span></div>
           <dl>
             <div><dt>Passenger</dt><dd>You</dd></div>
-            <div><dt>Your discount</dt><dd>₹1,000</dd></div>
-            <div><dt>Book within</dt><dd>Your first month</dd></div>
+            <div><dt>Your discount</dt><dd data-after="See Scapia">₹1,000</dd></div>
+            <div><dt>Book within</dt><dd data-after="See offer terms">Your first month</dd></div>
           </dl>
         </div>
         <div class="stub">
@@ -229,7 +235,7 @@
         <ol>
           <li><h3>Open my link</h3><p>Follow the steps shown on Scapia's site.</p></li>
           <li><h3>Wait for approval</h3><p>The issuing bank makes the decision.</p></li>
-          <li><h3>Book your flight</h3><p>Use the Scapia app within your first month.</p></li>
+          <li><h3>Book your flight</h3><p data-after="Use the Scapia app within the offer's time limit.">Use the Scapia app within your first month.</p></li>
         </ol>
       </section>
 
@@ -237,8 +243,8 @@
         <h2>Before you apply</h2>
         <div>
       <details open>
-        <summary>How do I get ₹1,000 off my first flight?</summary>
-        <p>Apply through my referral link, then book your first flight within your first month. Check the offer shown in the Scapia app before you book, because offers can change.</p>
+        <summary>How do I get the first flight offer?</summary>
+        <p>Apply through my referral link, then book your first flight within the time limit shown in the Scapia app. Offers can change every month, so check the current one before you book.</p>
       </details>
       <details>
         <summary>Is there a joining or annual fee?</summary>
@@ -269,10 +275,18 @@
   </main>
   <footer><div class="wrap">
     <p>This is an independent personal page by Dilpesh Badarshahi. It is not run, sponsored or endorsed by Scapia or its partner banks. "Scapia" is a trademark of its owner and is used here only to identify the card.</p>
-    <p>Card details checked on 17 December 2026 against <a href="https://www.scapia.cards/" target="_blank" rel="noopener">scapia.cards</a>. The ₹1,000 offer comes from Scapia's referral message. Terms can change, so confirm them before you apply. This is not financial advice.</p>
+    <p>Card details checked on 17 December 2026 against <a href="https://www.scapia.cards/" target="_blank" rel="noopener">scapia.cards</a>. <span data-after="First flight offers change every month.">The ₹1,000 offer for December 2026 comes from Scapia's referral message.</span> Terms can change, so confirm them before you apply. This is not financial advice.</p>
   </div></footer>
   <script>
     (function () {
+      // Once the offer month ends, swap in the general wording so an old offer is never shown
+      if (Date.now() > Date.parse(document.body.dataset.offerEnds)) {
+        document.querySelectorAll('[data-after]').forEach(function (e) { e.textContent = e.dataset.after; });
+        document.title = 'Scapia Card Referral Link: First Flight Offer';
+        var d = "Apply for the Scapia credit card with a referral link. See this month's first flight offer, the airport perks and the spend needed.";
+        document.querySelectorAll('meta[name="description"], meta[property="og:description"]').forEach(function (m) { m.content = d; });
+        document.querySelector('meta[property="og:title"]').content = document.title;
+      }
       var $ = function (id) { return document.getElementById(id); }, amt = $('amt');
       function show() {
         var v = +amt.value, left = 20000 - v, f = function (n) { return '₹' + n.toLocaleString('en-IN'); };
