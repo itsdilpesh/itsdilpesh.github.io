@@ -25,4 +25,10 @@
       <image:loc>https://itsdilpesh.github.io/logix/icons/icon512.png</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://itsdilpesh.github.io/scapia/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
