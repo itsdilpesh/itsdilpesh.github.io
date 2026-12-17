@@ -364,17 +364,19 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Loaded without blocking the first paint -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"></noscript>
 
   <style>
     :root {
-      --brand: #7c5cff;
+      --brand: #6d4aff;
       --brand-2: #a78bfa;
       --brand-ink: #4c2fd6;
       --brand-soft: #f1edff;
       --ink: #14112b;
       --ink-2: #4a4766;
-      --muted: #7a7795;
+      --muted: #6a6785;
       --line: #e8e5f3;
       --bg: #fbfaff;
       --card: #ffffff;
@@ -407,7 +409,7 @@
     .btn-sm { padding: 10px 18px; font-size: .9rem; }
     .btn-lg { padding: 16px 26px; font-size: 1.02rem; }
     .btn-brand { background: var(--brand); color: #fff; box-shadow: 0 8px 24px rgba(124,92,255,.35), inset 0 1px 0 rgba(255,255,255,.25); }
-    .btn-brand:hover { transform: translateY(-2px); background: #6d4bff; box-shadow: 0 14px 34px rgba(124,92,255,.42); }
+    .btn-brand:hover { transform: translateY(-2px); background: #5f3bf0; box-shadow: 0 14px 34px rgba(124,92,255,.42); }
     .btn-line { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
     .btn-line:hover { border-color: #cfc7f5; }
     .btn svg { width: 20px; height: 20px; }
@@ -582,7 +584,7 @@
     .who { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 36px; }
     .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
     .chips span { padding: 10px 16px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); font-weight: 600; font-size: .9rem; color: var(--ink-2); }
-    .privacy { border-radius: var(--radius); padding: 36px; background: linear-gradient(160deg, #10b981, #059669); color: #fff; position: relative; overflow: hidden; }
+    .privacy { border-radius: var(--radius); padding: 36px; background: linear-gradient(160deg, #047857, #065f46); color: #fff; position: relative; overflow: hidden; }
     .privacy::after { content: ''; position: absolute; right: -60px; bottom: -60px; width: 220px; height: 220px; border-radius: 50%; border: 36px solid rgba(255,255,255,.1); }
     .privacy h3 { font-size: 1.5rem; letter-spacing: -.03em; margin: 8px 0 12px; }
     .privacy p { color: #d1fae5; }
@@ -678,7 +680,7 @@
 <body>
   <header id="hdr">
     <div class="wrap nav">
-      <a class="brand" href="/logix/"><img src="icon.png" alt="Logix icon" width="34" height="34">Logix</a>
+      <a class="brand" href="/logix/"><img src="icon.webp" alt="Logix icon" width="34" height="34">Logix</a>
       <nav class="links" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#keka-hours">Keka hours</a>
@@ -711,7 +713,7 @@
             <div class="chrome">
               <div class="dots"><i></i><i></i><i></i></div>
               <div class="url">yourcompany.keka.com/#/me/attendance/logs</div>
-              <div class="ext"><img src="icon.png" alt=""></div>
+              <div class="ext"><img src="icon.webp" alt=""></div>
             </div>
             <div class="page">
               <div class="side"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -733,10 +735,10 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="#814bff" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M13.77 2.15C13.4 2 12.93 2 12 2s-1.4 0-1.77.15a2 2 0 0 0-1.08 1.08c-.1.23-.13.49-.14.87a1.63 1.63 0 0 1-.8 1.35 1.63 1.63 0 0 1-1.56.01c-.34-.18-.58-.28-.82-.31a2 2 0 0 0-1.48.4c-.32.24-.55.64-1.01 1.45-.47.8-.7 1.21-.75 1.6a2 2 0 0 0 .4 1.48c.14.19.35.35.67.56.47.3.78.8.78 1.36s-.3 1.06-.78 1.36c-.32.2-.53.36-.67.56a2 2 0 0 0-.4 1.48c.05.39.28.8.75 1.6.46.8.69 1.21 1.01 1.45a2 2 0 0 0 1.48.4c.24-.03.48-.13.82-.31a1.63 1.63 0 0 1 1.57.01c.48.28.77.8.79 1.35.01.38.05.64.14.87a2 2 0 0 0 1.08 1.08c.37.15.84.15 1.77.15s1.4 0 1.77-.15a2 2 0 0 0 1.08-1.08c.1-.23.13-.49.14-.87.02-.56.31-1.07.79-1.35a1.63 1.63 0 0 1 1.57-.01c.34.18.58.28.82.31a2 2 0 0 0 1.48-.4c.32-.24.55-.64 1.01-1.45.47-.8.7-1.21.75-1.6a2 2 0 0 0-.4-1.48c-.14-.19-.35-.35-.67-.56a1.6 1.6 0 0 1-.78-1.36c0-.56.3-1.06.78-1.36.32-.2.53-.36.67-.56a2 2 0 0 0 .4-1.48c-.05-.39-.28-.8-.75-1.6-.46-.8-.69-1.21-1.01-1.45a2 2 0 0 0-1.48-.4c-.24.03-.48.13-.82.31a1.63 1.63 0 0 1-1.57-.01 1.63 1.63 0 0 1-.79-1.35c-.01-.38-.05-.64-.14-.87a2 2 0 0 0-1.08-1.08Z"/></svg>
             </div>
             <div class="lx-body">
-              <div class="lx-tabs" role="tablist" aria-label="Day type">
-                <button class="on" data-t="full" type="button">Full Day</button>
-                <button data-t="half" type="button">Half Day</button>
-                <button data-t="partial" type="button">Partial Day</button>
+              <div class="lx-tabs" role="group" aria-label="Day type">
+                <button class="on" aria-pressed="true" data-t="full" type="button">Full Day</button>
+                <button aria-pressed="false" data-t="half" type="button">Half Day</button>
+                <button aria-pressed="false" data-t="partial" type="button">Partial Day</button>
               </div>
               <div class="lx-time">
                 <div><p id="lx-h">06</p><span>Hours</span></div>
@@ -1036,7 +1038,7 @@
     <section style="padding-top:0">
       <div class="wrap">
         <div class="final reveal">
-          <img src="icon.png" alt="" width="72" height="72">
+          <img src="icon.webp" alt="" width="72" height="72">
           <h2>Your log-off time, one click away</h2>
           <p>Join hundreds of Keka users who never do punch math again.</p>
           <a class="btn btn-white btn-lg" href="https://chromewebstore.google.com/detail/logix-keka-time-tracker/nlgdhbooadoofkcnfilbhffncnifibhm" target="_blank" rel="noopener">Add Logix to Chrome, free</a>
@@ -1083,7 +1085,7 @@
       }
       document.querySelectorAll('.lx-tabs button').forEach(function (b) {
         b.addEventListener('click', function () {
-          document.querySelectorAll('.lx-tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
+          document.querySelectorAll('.lx-tabs button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
           day = b.dataset.t; render();
         });
       });
